@@ -25,7 +25,7 @@
 - Ignorer un fichier :
 - Ajoutez un fichier .gitignore :
 
-    ![...](images/image5.png)
+   ![...](images/image5.png)
   
 - Création de la branche dev
 - Ajout de modifications dans dev
