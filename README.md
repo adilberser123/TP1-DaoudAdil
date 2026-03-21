@@ -1,7 +1,7 @@
 # TP Git
 
 ## Etapes : 
-- Initialisation du dépôt
+- Initialisation du dépôt :
 - Ajout des fichiers Java
   
      ![...](images/image1.png)
@@ -13,7 +13,7 @@
    Remarque :
   Après le commit, il n’y a plus de modifications en attente. Tous les fichiers sont enregistrés dans le dépôt Git.
 
-- Exécutez la commande git add -A pour ajouter tous les fichiers actuels de votreprojet.
+- Exécutez la commande git add -A pour ajouter tous les fichiers actuels de votreprojet :
 - Qu’affiche la commande git status ?
 
     ![...](images/image3.png)
@@ -28,8 +28,7 @@
    ![...](images/image5.png)
   
 - Création de la branche dev
-- Ajout de modifications dans dev
-- Merge avec Pull Request
+- Ajout de modifications dans dev &&  Merge avec Pull Request : 
 
      ![...](images/image6.png)
   
